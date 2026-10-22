@@ -1,16 +1,173 @@
-# 💫 About Me:
-Hi  My name is prem maurya<br>Frontend Developer | React | Tailwind CSS | UI-Focused | Node.js<br>Full-Stack Developer focused on JavaScript and modern web technologies.<br><br>I build projects using React, APIs, and Tailwind CSS, while actively learning backend development with Node.js and Express.<br><br>My goal is to grow into a strong software engineer through consistent practice and real-world projects.<br><br>🌍 I'm based in India<br>🖥️ See my portfolio at <a href="https://portfolio-lovat-eight-72.vercel.app/" target="_blank">portfolio</a><br>✉️ You can contact me at premmaurya537@gmail.com<br>🧠 I'm currently learning Advanced JavaScript, React, REST APIs, and Backend Development with Node.js & Express<br>👥 I'm looking to collaborate on Frontend and Full-Stack web projects, open-source contributions, and real-world product ideas<br>💬 Ask me about Interested in scalable UI, clean code, and practical problem-solving.
+# Hey, I'm Prem Kumar Maurya 👋
 
+### Full-Stack Developer | Building Interactive Web Experiences
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/premmaurya222) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:premmaurya537@gmail.com) 
+I build modern web applications with a focus on clean UI, smooth interactions, and practical solutions. I'm interested in full-stack development, AI-powered applications, and UI/UX design.
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Premkmaurya&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Premkmaurya&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Premkmaurya&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 📍 Based in Hardoi, Uttar Pradesh, India
+- 💻 Focused on full-stack web development
+- 🤖 Exploring AI-powered applications and generative AI
+- 🎨 Interested in interactive interfaces, animations, and user experience
+- 🌱 Always learning and building new projects
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Premkmaurya&icon=1&color=0)](https://visitcount.itsvg.in)
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Premkmaurya">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/prem-maurya-8640b5319/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/premmaurya222">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://portfolio-lovat-eight-72.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:premmaurya537@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
+### Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c" alt="Programming languages"/>
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" alt="Frontend technologies"/>
+</p>
+
+### Backend & Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" alt="Backend and database technologies"/>
+</p>
+
+### Tools & Deployment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify" alt="Development tools"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🩺 MediScan — AI-Powered Medical Assistant
+
+An AI-powered application designed to help users understand medical documents in simpler language.
+
+- Analyzes prescriptions and lab reports.
+- Uses OCR and generative AI to process medical information.
+- Aims to make complex medical terminology easier to understand.
+
+**Technologies:** Generative AI, OCR, JavaScript, Web Development
+
+### 📚 StudySync — AI Student Tutor
+
+An AI-powered learning application designed to generate quizzes and mock tests from study materials.
+
+- Upload PDFs and use their content as learning material.
+- Generate quizzes and practice questions.
+- Support self-paced learning and revision.
+
+**Technologies:** React, Generative AI, JavaScript
+
+### 💬 AI Chat Application
+
+A ChatGPT-inspired application built to explore conversational AI and full-stack development.
+
+- Integrates the Google Gemini API.
+- Uses MongoDB for data storage.
+- Implements authentication and conversation-related features.
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Gemini API
+
+### 🎨 Interactive Developer Portfolio
+
+A portfolio focused on interactive web experiences, visual storytelling, and motion design.
+
+- Built with Next.js and TypeScript.
+- Uses GSAP for animation and scroll-based interactions.
+- Explores smooth scrolling, responsive layouts, and modern UI design.
+
+**Technologies:** Next.js, TypeScript, GSAP, Lenis
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Premkmaurya&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Prem's GitHub statistics"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Premkmaurya&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most used programming languages"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Premkmaurya&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Premkmaurya&theme=tokyo-night&hide_border=true"
+    alt="GitHub contribution activity graph"
+  />
+</p>
+
+---
+
+## 🧠 What I'm Focused On
+
+- Building full-stack applications with React, Next.js, and Node.js.
+- Improving my problem-solving and programming skills.
+- Exploring AI integrations in real-world web applications.
+- Creating responsive interfaces with thoughtful animations and interactions.
+- Learning better software architecture and development practices.
+
+---
+
+## ✍️ Developer Quote
+
+<p align="center">
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+    alt="Random developer quote"
+  />
+</p>
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving one project at a time. 🚀</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Premkmaurya">
+    <img src="https://komarev.com/ghpvc/?username=Premkmaurya&style=flat-square&color=blueviolet" alt="Profile views"/>
+  </a>
+</p>
