@@ -1,4 +1,4 @@
-# Hey, I'm Prem Kumar Maurya 👋
+# Hey, I'm Prem Maurya 👋
 
 ### Full-Stack Developer | Building Interactive Web Experiences
 
@@ -60,51 +60,6 @@ I build modern web applications with a focus on clean UI, smooth interactions, a
   <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify" alt="Development tools"/>
 </p>
 
----
-
-## 🚀 Featured Projects
-
-### 🩺 MediScan — AI-Powered Medical Assistant
-
-An AI-powered application designed to help users understand medical documents in simpler language.
-
-- Analyzes prescriptions and lab reports.
-- Uses OCR and generative AI to process medical information.
-- Aims to make complex medical terminology easier to understand.
-
-**Technologies:** Generative AI, OCR, JavaScript, Web Development
-
-### 📚 StudySync — AI Student Tutor
-
-An AI-powered learning application designed to generate quizzes and mock tests from study materials.
-
-- Upload PDFs and use their content as learning material.
-- Generate quizzes and practice questions.
-- Support self-paced learning and revision.
-
-**Technologies:** React, Generative AI, JavaScript
-
-### 💬 AI Chat Application
-
-A ChatGPT-inspired application built to explore conversational AI and full-stack development.
-
-- Integrates the Google Gemini API.
-- Uses MongoDB for data storage.
-- Implements authentication and conversation-related features.
-
-**Technologies:** React, Node.js, Express.js, MongoDB, Gemini API
-
-### 🎨 Interactive Developer Portfolio
-
-A portfolio focused on interactive web experiences, visual storytelling, and motion design.
-
-- Built with Next.js and TypeScript.
-- Uses GSAP for animation and scroll-based interactions.
-- Explores smooth scrolling, responsive layouts, and modern UI design.
-
-**Technologies:** Next.js, TypeScript, GSAP, Lenis
-
----
 
 ## 📊 GitHub Statistics
 
@@ -128,19 +83,6 @@ A portfolio focused on interactive web experiences, visual storytelling, and mot
   />
 </p>
 
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Premkmaurya&theme=tokyo-night&hide_border=true"
-    alt="GitHub contribution activity graph"
-  />
-</p>
-
----
-
 ## 🧠 What I'm Focused On
 
 - Building full-stack applications with React, Next.js, and Node.js.
@@ -161,13 +103,3 @@ A portfolio focused on interactive web experiences, visual storytelling, and mot
 </p>
 
 ---
-
-<p align="center">
-  <i>Building, learning, and improving one project at a time. 🚀</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Premkmaurya">
-    <img src="https://komarev.com/ghpvc/?username=Premkmaurya&style=flat-square&color=blueviolet" alt="Profile views"/>
-  </a>
-</p>
